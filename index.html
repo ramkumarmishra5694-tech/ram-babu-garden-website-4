@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BarkifyPets – Happy Pets, Happy Hearts | Premium Dog Store India</title>
+<meta name="description" content="Buy premium dog breeds in India from BarkifyPets. We offer Golden Retrievers, German Shepherds, Huskies, Poodles, and more. Located in Rajendra Nagar. Call +918796309194." />
+<meta name="keywords" content="dog breeds India, buy puppy online, premium pet store, BarkifyPets, dog for sale Rajendra Nagar" />
+<meta name="author" content="BarkifyPets" />
+<meta property="og:title" content="BarkifyPets – Happy Pets, Happy Hearts" />
+<meta property="og:description" content="Premium dog breeds available in India. Trusted pet store." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#e8637a" />
+<link rel="icon" href="/icon.svg" type="image/svg+xml" />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Tailwind CDN (JIT) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        colors: {
+          background: 'var(--background)',
+          foreground: 'var(--foreground)',
+          card: 'var(--card)',
+          'card-foreground': 'var(--card-foreground)',
+          popover: 'var(--popover)',
+          'popover-foreground': 'var(--popover-foreground)',
+          primary: 'var(--primary)',
+          'primary-foreground': 'var(--primary-foreground)',
+          secondary: 'var(--secondary)',
+          'secondary-foreground': 'var(--secondary-foreground)',
+          muted: 'var(--muted)',
+          'muted-foreground': 'var(--muted-foreground)',
+          accent: 'var(--accent)',
+          'accent-foreground': 'var(--accent-foreground)',
+          destructive: 'var(--destructive)',
+          border: 'var(--border)',
+          input: 'var(--input)',
+          ring: 'var(--ring)',
+        },
+        borderRadius: {
+          sm: 'calc(var(--radius) * 0.6)',
+          md: 'calc(var(--radius) * 0.8)',
+          lg: 'var(--radius)',
+          xl: 'calc(var(--radius) * 1.4)',
+          '2xl': 'calc(var(--radius) * 1.8)',
+          '3xl': 'calc(var(--radius) * 2.2)',
+        },
+        fontFamily: {
+          sans: ['Poppins', 'sans-serif'],
+          display: ['Playfair Display', 'serif'],
+        },
+      },
+    },
+  }
+</script>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-background text-foreground font-sans antialiased">
+
+<!-- ============ HEADER ============ -->
+<div class="bg-primary text-white text-xs py-2 px-4 flex items-center justify-between">
+  <span class="hidden sm:flex items-center gap-1">
+    <i data-lucide="phone" class="w-3 h-3"></i>
+    Call Us: +918796309194
+  </span>
+  <span class="text-center flex-1 sm:flex-none">
+    Free Health Certificate with Every Puppy! &nbsp;|&nbsp; India's Most Trusted Pet Store
+  </span>
+  <span class="hidden sm:block">E-4, Flat 902, Sukh Dham Apt, Rajendra Nagar</span>
+</div>
+
+<header id="site-header" class="sticky top-0 z-50 transition-all duration-300 bg-background/90 backdrop-blur-sm">
+  <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2 shrink-0">
+      <img src="/logo.png" alt="BarkifyPets Logo" class="h-14 w-14 object-contain" />
+      <div class="hidden sm:block">
+        <p class="font-bold text-lg leading-tight text-foreground">BarkifyPets</p>
+        <p class="text-xs text-muted-foreground">Happy Pets, Happy Hearts</p>
+      </div>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-1">
+      <a href="#home" class="px-3 py-2 text-sm font-medium text-foreground hover:text-primary rounded-lg transition-colors hover:bg-accent">Home</a>
+      <a href="#breeds" class="px-3 py-2 text-sm font-medium text-foreground hover:text-primary rounded-lg transition-colors hover:bg-accent">Breeds</a>
+      <a href="#categories" class="px-3 py-2 text-sm font-medium text-foreground hover:text-primary rounded-lg transition-colors hover:bg-accent">Categories</a>
+      <a href="#gallery" class="px-3 py-2 text-sm font-medium text-foreground hover:text-primary rounded-lg transition-colors hover:bg-accent">Gallery</a>
+      <a href="#blog" class="px-3 py-2 text-sm font-medium text-foreground hover:text-primary rounded-lg transition-colors hover:bg-accent">Blog</a>
+      <a href="#contact" class="px-3 py-2 text-sm font-medium text-foreground hover:text-primary rounded-lg transition-colors hover:bg-accent">Contact</a>
+    </nav>
+
+    <div class="flex items-center gap-2">
+      <button id="search-toggle" aria-label="Search" class="p-2 rounded-full hover:bg-accent transition-colors text-foreground">
+        <i data-lucide="search" class="w-5 h-5"></i>
+      </button>
+
+      <a href="#breeds" aria-label="Wishlist" class="relative p-2 rounded-full hover:bg-accent transition-colors text-foreground">
+        <i data-lucide="heart" class="w-5 h-5"></i>
+        <span id="wishlist-count" class="hidden absolute -top-0.5 -right-0.5 bg-primary text-white text-xs rounded-full w-4 h-4 items-center justify-center font-bold">0</span>
+      </a>
+
+      <button id="theme-toggle" aria-label="Toggle theme" class="p-2 rounded-full hover:bg-accent transition-colors text-foreground">
+        <i data-lucide="moon" class="w-5 h-5"></i>
+      </button>
+
+      <a href="https://wa.me/918796309194" target="_blank" rel="noopener noreferrer" class="hidden sm:flex items-center gap-2 bg-primary text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-primary/90 transition-colors">
+        <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+
+      <button id="menu-toggle" aria-label="Menu" class="lg:hidden p-2 rounded-full hover:bg-accent transition-colors text-foreground">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Search Bar -->
+  <div id="search-bar" class="hidden border-t border-border bg-background px-4 py-3">
+    <form id="search-form" class="max-w-2xl mx-auto relative">
+      <i data-lucide="search" class="w-[18px] h-[18px] absolute left-3 top-1/2 -translate-y-1/2 text-muted-foreground"></i>
+      <input id="search-input" type="text" placeholder="Search dog breeds..." class="w-full pl-10 pr-24 py-2.5 bg-muted rounded-xl text-sm border border-border focus:outline-none focus:ring-2 focus:ring-primary text-foreground placeholder:text-muted-foreground" />
+      <button type="submit" class="absolute right-1.5 top-1/2 -translate-y-1/2 bg-primary text-white text-sm font-semibold px-4 py-1.5 rounded-lg hover:bg-primary/90 transition-colors">Search</button>
+    </form>
+  </div>
+
+  <!-- Mobile Nav -->
+  <nav id="mobile-nav" class="hidden lg:hidden border-t border-border bg-background px-4 py-4 flex-col gap-1">
+    <a href="#home" class="px-4 py-3 rounded-xl text-sm font-medium hover:bg-accent hover:text-primary transition-colors text-foreground">Home</a>
+    <a href="#breeds" class="px-4 py-3 rounded-xl text-sm font-medium hover:bg-accent hover:text-primary transition-colors text-foreground">Breeds</a>
+    <a href="#categories" class="px-4 py-3 rounded-xl text-sm font-medium hover:bg-accent hover:text-primary transition-colors text-foreground">Categories</a>
+    <a href="#gallery" class="px-4 py-3 rounded-xl text-sm font-medium hover:bg-accent hover:text-primary transition-colors text-foreground">Gallery</a>
+    <a href="#blog" class="px-4 py-3 rounded-xl text-sm font-medium hover:bg-accent hover:text-primary transition-colors text-foreground">Blog</a>
+    <a href="#contact" class="px-4 py-3 rounded-xl text-sm font-medium hover:bg-accent hover:text-primary transition-colors text-foreground">Contact</a>
+    <a href="https://wa.me/918796309194" target="_blank" rel="noopener noreferrer" class="mt-2 flex items-center justify-center gap-2 bg-primary text-white px-4 py-3 rounded-xl text-sm font-semibold">Chat on WhatsApp</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section id="home" class="relative h-[88vh] min-h-[520px] max-h-[800px] overflow-hidden">
+  <img src="/hero1.png" alt="BarkifyPets — Premium Puppies" class="absolute inset-0 w-full h-full object-cover" />
+  <div class="absolute inset-0 bg-gradient-to-r from-rose-50/95 via-rose-50/75 to-rose-50/10"></div>
+
+  <div class="absolute inset-0 flex items-center">
+    <div class="max-w-7xl mx-auto px-6 w-full grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+      <div>
+        <span class="inline-flex items-center gap-1.5 bg-rose-100 border border-rose-300 text-rose-700 text-xs font-semibold px-4 py-1.5 rounded-full mb-4">
+          <i data-lucide="star" class="w-3 h-3 fill-rose-500 text-rose-500"></i>
+          Premium Puppies Available
+        </span>
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold text-rose-950 leading-tight text-balance mb-3">
+          Find Your Perfect <span class="text-gradient">Furry Companion</span>
+        </h1>
+        <p class="text-base sm:text-lg text-rose-800/80 leading-relaxed mb-8 max-w-md">
+          India's most trusted premium dog store. Health-certified puppies with lifetime support.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-8">
+          <a href="#breeds" class="bg-rose-600 text-white px-8 py-3.5 rounded-full font-semibold hover:bg-rose-700 transition-all shadow-lg hover:shadow-rose-400/40 hover:-translate-y-0.5">Explore Breeds</a>
+          <a href="https://wa.me/918796309194" target="_blank" rel="noopener noreferrer" class="bg-white/90 backdrop-blur-sm border border-rose-200 text-rose-700 px-8 py-3.5 rounded-full font-semibold hover:bg-white transition-all shadow-sm">WhatsApp Us</a>
+        </div>
+        <div class="flex flex-wrap gap-4">
+          <span class="flex items-center gap-1.5 text-sm text-rose-700">
+            <span class="w-4 h-4 rounded-full bg-rose-200 flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span></span>
+            Health Certified
+          </span>
+          <span class="flex items-center gap-1.5 text-sm text-rose-700">
+            <span class="w-4 h-4 rounded-full bg-rose-200 flex items-center justify-center"><span class="w-1.5 h-1.5 rounded-full bg-rose-600"></span></span>
+            Vaccinated
+          </span>
+        </div>
+      </div>
+
+      <div class="hidden lg:flex flex-col gap-3 items-end">
+        <div class="flex gap-3">
+          <div class="relative w-44 h-32 rounded-2xl overflow-hidden shadow-xl ring-2 ring-rose-200">
+            <img src="/hero2.png" alt="Happy family with pet" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-rose-900/10"></div>
+            <span class="absolute bottom-2 left-2 text-xs font-semibold text-white bg-rose-600/80 backdrop-blur-sm px-2 py-0.5 rounded-full">2000+ Families</span>
+          </div>
+          <div class="relative w-44 h-32 rounded-2xl overflow-hidden shadow-xl ring-2 ring-rose-200 mt-6">
+            <img src="/hero3.png" alt="Premium breed puppies" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-rose-900/10"></div>
+            <span class="absolute bottom-2 left-2 text-xs font-semibold text-white bg-rose-600/80 backdrop-blur-sm px-2 py-0.5 rounded-full">44+ Breeds</span>
+          </div>
+        </div>
+        <p class="text-xs text-rose-600 font-medium mr-2">All puppies are vet-certified &amp; vaccinated</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="absolute bottom-0 left-0 right-0 hidden md:block">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-white/95 backdrop-blur-md border border-rose-100 shadow-lg rounded-t-2xl mx-auto max-w-3xl px-8 py-4 flex items-center justify-around gap-6">
+        <div class="text-center"><p class="text-xl font-bold text-rose-600">2000+</p><p class="text-xs text-rose-800/70">Happy Families</p></div>
+        <div class="text-center"><p class="text-xl font-bold text-rose-600">44+</p><p class="text-xs text-rose-800/70">Dog Breeds</p></div>
+        <div class="text-center"><p class="text-xl font-bold text-rose-600">5★</p><p class="text-xs text-rose-800/70">Average Rating</p></div>
+        <div class="text-center"><p class="text-xl font-bold text-rose-600">10+</p><p class="text-xs text-rose-800/70">Years Experience</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<section id="categories" class="py-20 bg-secondary/30">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <span class="text-primary text-sm font-semibold uppercase tracking-widest">Browse By</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-foreground mt-2 text-balance">Featured Categories</h2>
+      <p class="text-muted-foreground mt-3 max-w-xl mx-auto leading-relaxed">Find your perfect dog breed based on your lifestyle, home, and preferences.</p>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+      <a href="#breeds" class="group bg-card border border-border rounded-2xl p-5 flex flex-col items-center gap-3 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center bg-pink-50 text-pink-600"><i data-lucide="heart" class="w-7 h-7"></i></div>
+        <div><p class="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">Family Dogs</p><p class="text-xs text-muted-foreground mt-0.5">6 Breeds</p></div>
+      </a>
+      <a href="#breeds" class="group bg-card border border-border rounded-2xl p-5 flex flex-col items-center gap-3 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center bg-blue-50 text-blue-600"><i data-lucide="shield" class="w-7 h-7"></i></div>
+        <div><p class="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">Guard Dogs</p><p class="text-xs text-muted-foreground mt-0.5">4 Breeds</p></div>
+      </a>
+      <a href="#breeds" class="group bg-card border border-border rounded-2xl p-5 flex flex-col items-center gap-3 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center bg-yellow-50 text-yellow-600"><i data-lucide="zap" class="w-7 h-7"></i></div>
+        <div><p class="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">Active & Sports</p><p class="text-xs text-muted-foreground mt-0.5">3 Breeds</p></div>
+      </a>
+      <a href="#breeds" class="group bg-card border border-border rounded-2xl p-5 flex flex-col items-center gap-3 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center bg-purple-50 text-purple-600"><i data-lucide="award" class="w-7 h-7"></i></div>
+        <div><p class="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">Show Dogs</p><p class="text-xs text-muted-foreground mt-0.5">5 Breeds</p></div>
+      </a>
+      <a href="#breeds" class="group bg-card border border-border rounded-2xl p-5 flex flex-col items-center gap-3 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center bg-green-50 text-green-600"><i data-lucide="home" class="w-7 h-7"></i></div>
+        <div><p class="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">Apartment Dogs</p><p class="text-xs text-muted-foreground mt-0.5">4 Breeds</p></div>
+      </a>
+      <a href="#breeds" class="group bg-card border border-border rounded-2xl p-5 flex flex-col items-center gap-3 hover:border-primary hover:shadow-lg hover:-translate-y-1 transition-all duration-300 text-center">
+        <div class="w-14 h-14 rounded-xl flex items-center justify-center bg-teal-50 text-teal-600"><i data-lucide="leaf" class="w-7 h-7"></i></div>
+        <div><p class="font-semibold text-sm text-foreground group-hover:text-primary transition-colors">Hypoallergenic</p><p class="text-xs text-muted-foreground mt-0.5">2 Breeds</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BREEDS GALLERY (rendered by JS) ============ -->
+<section id="breeds" class="py-20 bg-background relative overflow-hidden">
+  <div class="pointer-events-none absolute -top-32 left-1/4 w-96 h-96 bg-red-500/5 rounded-full blur-3xl"></div>
+  <div class="pointer-events-none absolute bottom-0 right-1/4 w-96 h-96 bg-rose-500/5 rounded-full blur-3xl"></div>
+  <div class="max-w-7xl mx-auto px-4 relative z-10">
+    <div class="text-center mb-10">
+      <div class="inline-flex items-center gap-2 bg-red-50 border border-red-200/50 text-red-600 text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-4">
+        <span class="w-1.5 h-1.5 bg-red-500 rounded-full animate-pulse"></span>
+        Our Dogs
+      </div>
+      <h2 class="text-3xl sm:text-5xl font-bold text-foreground mt-2 text-balance">Premium Dog Breeds</h2>
+      <p class="text-muted-foreground mt-3 max-w-xl mx-auto leading-relaxed" id="breeds-subtitle">44+ breeds — all health-certified, vaccinated, and with a 30-day health guarantee. Hover cards for 3D preview.</p>
+    </div>
+
+    <div class="flex flex-col items-center gap-4 mb-10">
+      <div class="relative w-full max-w-sm">
+        <input id="breed-search" type="text" placeholder="Search breed..." class="w-full bg-secondary border border-border rounded-2xl px-5 py-3 text-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-red-500/40 focus:border-red-400 transition-all" />
+      </div>
+      <div id="breed-filters" class="flex flex-wrap justify-center gap-2"></div>
+    </div>
+
+    <p class="text-center text-xs text-muted-foreground mb-6">Showing <span id="breed-count" class="font-semibold text-foreground">44</span> of 44 breeds</p>
+
+    <div id="gallery" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4"></div>
+    <div id="no-breeds" class="hidden text-center py-20 text-muted-foreground">
+      <p class="text-lg font-medium">No breeds found</p>
+      <p class="text-sm mt-1">Try a different search or filter</p>
+    </div>
+  </div>
+</section>
+
+<!-- Breed Modal -->
+<div id="breed-modal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-md flex items-center justify-center p-4">
+  <div id="breed-modal-content" class="bg-card border border-red-200/30 rounded-3xl max-w-lg w-full overflow-hidden shadow-[0_0_60px_rgba(220,38,38,0.25)] relative max-h-[90vh] overflow-y-auto"></div>
+</div>
+
+<!-- ============ AI RECOMMENDATIONS ============ -->
+<section class="py-20 bg-secondary/30">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="text-center mb-10">
+      <span class="inline-flex items-center gap-2 text-primary text-sm font-semibold uppercase tracking-widest">
+        <i data-lucide="sparkles" class="w-4 h-4"></i> AI Powered
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-foreground mt-2 text-balance">Find Your Perfect Breed</h2>
+      <p class="text-muted-foreground mt-3 leading-relaxed">Answer 3 quick questions and our AI will recommend the best dog breed for your lifestyle.</p>
+    </div>
+
+    <div class="bg-card border border-border rounded-3xl overflow-hidden shadow-lg">
+      <div id="ai-question-panel" class="p-8">
+        <div class="flex gap-2 mb-8" id="ai-progress"></div>
+        <div class="flex items-start gap-3 mb-6">
+          <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center shrink-0 mt-0.5">
+            <i data-lucide="sparkles" class="w-[18px] h-[18px] text-primary"></i>
+          </div>
+          <div>
+            <p class="text-xs text-muted-foreground mb-1" id="ai-step-label">Question 1 of 3</p>
+            <h3 class="text-lg font-bold text-foreground" id="ai-question-text">Where do you live?</h3>
+          </div>
+        </div>
+        <div class="flex flex-col gap-3" id="ai-options"></div>
+      </div>
+
+      <div id="ai-results-panel" class="hidden p-8">
+        <div class="flex items-center gap-2 mb-6">
+          <i data-lucide="sparkles" class="w-5 h-5 text-primary"></i>
+          <h3 class="text-lg font-bold text-foreground">AI Recommendations For You</h3>
+        </div>
+        <div class="flex flex-col gap-4 mb-6" id="ai-results-list"></div>
+        <div class="flex gap-3">
+          <a href="https://wa.me/918796309194" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 bg-primary text-white py-3.5 rounded-xl font-semibold text-sm hover:bg-primary/90 transition-colors">
+            <i data-lucide="message-circle" class="w-4 h-4"></i> Enquire on WhatsApp
+          </a>
+          <button id="ai-retake" class="px-5 py-3.5 rounded-xl border border-border text-sm font-medium text-foreground hover:bg-accent transition-colors">Retake</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="py-20 bg-secondary/30">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <span class="text-primary text-sm font-semibold uppercase tracking-widest">Testimonials</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-foreground mt-2 text-balance">What Our Families Say</h2>
+      <div class="flex items-center justify-center gap-3 mt-6">
+        <span class="text-5xl font-bold text-foreground">4.8</span>
+        <div>
+          <div class="flex gap-1">
+            <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+            <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+          </div>
+          <p class="text-sm text-muted-foreground mt-1">Based on 600+ reviews</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5 mb-8"></div>
+
+    <div class="flex items-center justify-center gap-3">
+      <button id="reviews-prev" class="w-10 h-10 rounded-full border border-border flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary disabled:opacity-40 disabled:cursor-not-allowed transition-all">
+        <i data-lucide="chevron-left" class="w-[18px] h-[18px]"></i>
+      </button>
+      <span id="reviews-range" class="text-sm text-muted-foreground">1–3 of 6</span>
+      <button id="reviews-next" class="w-10 h-10 rounded-full border border-border flex items-center justify-center hover:bg-primary hover:text-white hover:border-primary disabled:opacity-40 disabled:cursor-not-allowed transition-all">
+        <i data-lucide="chevron-right" class="w-[18px] h-[18px]"></i>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BLOG ============ -->
+<section id="blog" class="py-20 bg-background">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex flex-col sm:flex-row items-start sm:items-end justify-between gap-4 mb-10">
+      <div>
+        <span class="text-primary text-sm font-semibold uppercase tracking-widest">Our Blog</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-foreground mt-2 text-balance">Pet Care Tips & Stories</h2>
+      </div>
+      <a href="#blog" class="flex items-center gap-2 text-sm font-semibold text-primary hover:gap-3 transition-all">View All Articles <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <article class="group bg-card border border-border rounded-2xl overflow-hidden hover:shadow-xl transition-all hover:-translate-y-1 duration-300">
+        <div class="relative h-48 zoom-img">
+          <img src="/blog1.png" alt="Top 5 Dog Nutrition Tips Every Owner Should Know" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 text-xs font-semibold px-3 py-1 rounded-full bg-green-50 text-green-700">Nutrition</span>
+        </div>
+        <div class="p-5">
+          <h3 class="font-bold text-foreground leading-snug mb-2 group-hover:text-primary transition-colors text-balance">Top 5 Dog Nutrition Tips Every Owner Should Know</h3>
+          <p class="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-2">Proper nutrition is the foundation of your dog's health. Learn what to feed your puppy at different life stages for optimal growth and vitality.</p>
+          <div class="flex items-center justify-between text-xs text-muted-foreground border-t border-border pt-3">
+            <span class="flex items-center gap-1.5"><i data-lucide="user" class="w-3 h-3"></i>Dr. Ramesh Kumar</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3 h-3"></i>5 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="group bg-card border border-border rounded-2xl overflow-hidden hover:shadow-xl transition-all hover:-translate-y-1 duration-300">
+        <div class="relative h-48 zoom-img">
+          <img src="/blog2.png" alt="How to Train Your Puppy in 7 Days: Proven Methods" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 text-xs font-semibold px-3 py-1 rounded-full bg-blue-50 text-blue-700">Training</span>
+        </div>
+        <div class="p-5">
+          <h3 class="font-bold text-foreground leading-snug mb-2 group-hover:text-primary transition-colors text-balance">How to Train Your Puppy in 7 Days: Proven Methods</h3>
+          <p class="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-2">Consistent training from day one makes all the difference. Follow our expert-approved 7-day schedule to build good habits fast.</p>
+          <div class="flex items-center justify-between text-xs text-muted-foreground border-t border-border pt-3">
+            <span class="flex items-center gap-1.5"><i data-lucide="user" class="w-3 h-3"></i>Amit Sharma</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3 h-3"></i>7 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="group bg-card border border-border rounded-2xl overflow-hidden hover:shadow-xl transition-all hover:-translate-y-1 duration-300">
+        <div class="relative h-48 zoom-img">
+          <img src="/blog3.png" alt="Choosing the Right Vet: A Guide for New Dog Parents" class="w-full h-full object-cover" />
+          <span class="absolute top-3 left-3 text-xs font-semibold px-3 py-1 rounded-full bg-pink-50 text-pink-700">Healthcare</span>
+        </div>
+        <div class="p-5">
+          <h3 class="font-bold text-foreground leading-snug mb-2 group-hover:text-primary transition-colors text-balance">Choosing the Right Vet: A Guide for New Dog Parents</h3>
+          <p class="text-sm text-muted-foreground leading-relaxed mb-4 line-clamp-2">Your puppy's first vet visit sets the tone. Here's everything you need to know to find a trusted veterinarian in your area.</p>
+          <div class="flex items-center justify-between text-xs text-muted-foreground border-t border-border pt-3">
+            <span class="flex items-center gap-1.5"><i data-lucide="user" class="w-3 h-3"></i>Dr. Priya Mehta</span>
+            <span class="flex items-center gap-1.5"><i data-lucide="clock" class="w-3 h-3"></i>4 min read</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="py-20 bg-secondary/30">
+  <div class="max-w-3xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <span class="inline-flex items-center gap-2 text-primary text-sm font-semibold uppercase tracking-widest">
+        <i data-lucide="help-circle" class="w-4 h-4"></i> FAQ
+      </span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-foreground mt-2 text-balance">Frequently Asked Questions</h2>
+      <p class="text-muted-foreground mt-3 leading-relaxed">Everything you need to know before bringing your puppy home.</p>
+    </div>
+    <div id="faq-list" class="flex flex-col gap-3"></div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="py-16 bg-primary">
+  <div class="max-w-2xl mx-auto px-4 text-center">
+    <div class="w-12 h-12 bg-white/15 rounded-xl flex items-center justify-center mx-auto mb-4">
+      <i data-lucide="mail" class="w-[22px] h-[22px] text-white"></i>
+    </div>
+    <h2 class="text-2xl sm:text-3xl font-bold text-white text-balance mb-3">Stay Updated with BarkifyPets</h2>
+    <p class="text-white/80 text-sm leading-relaxed mb-7">Get the latest news on new breeds, pet care tips, exclusive offers, and more — delivered to your inbox.</p>
+
+    <div id="newsletter-success" class="hidden items-center justify-center gap-3 bg-white/15 rounded-2xl px-6 py-4">
+      <i data-lucide="check-circle" class="w-[22px] h-[22px] text-white"></i>
+      <span class="text-white font-semibold">You're subscribed! Welcome to the BarkifyPets family.</span>
+    </div>
+
+    <form id="newsletter-form" class="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+      <input id="newsletter-email" type="email" required placeholder="Enter your email address" class="flex-1 px-5 py-3.5 rounded-xl bg-white/15 border border-white/30 text-white placeholder:text-white/60 text-sm focus:outline-none focus:ring-2 focus:ring-white/50" />
+      <button type="submit" class="bg-white text-primary px-6 py-3.5 rounded-xl font-bold text-sm hover:bg-white/90 transition-colors whitespace-nowrap">Subscribe Free</button>
+    </form>
+    <p class="text-white/50 text-xs mt-4">No spam. Unsubscribe anytime.</p>
+  </div>
+</section>
+
+<!-- ============ RECENTLY VIEWED ============ -->
+<section id="recently-viewed-section" class="hidden py-14 bg-background border-t border-border">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="flex items-center gap-2 mb-6">
+      <i data-lucide="clock" class="w-[18px] h-[18px] text-primary"></i>
+      <h2 class="text-xl font-bold text-foreground">Recently Viewed</h2>
+    </div>
+    <div id="recently-viewed-list" class="flex gap-4 overflow-x-auto pb-2"></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="py-20 bg-background">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="text-center mb-12">
+      <span class="text-primary text-sm font-semibold uppercase tracking-widest">Get In Touch</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-foreground mt-2 text-balance">Contact BarkifyPets</h2>
+      <p class="text-muted-foreground mt-3 max-w-xl mx-auto leading-relaxed">Have questions about a breed? Ready to bring a puppy home? We're here to help.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      <div class="flex flex-col gap-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div class="bg-card border border-border rounded-2xl p-5 flex items-start gap-3">
+            <div class="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center shrink-0"><i data-lucide="phone" class="w-[18px] h-[18px] text-primary"></i></div>
+            <div><p class="text-xs text-muted-foreground font-medium uppercase">Call Us</p><a href="tel:+918796309194" class="text-sm font-bold text-foreground hover:text-primary transition-colors">+91 87963 09194</a></div>
+          </div>
+          <div class="bg-card border border-border rounded-2xl p-5 flex items-start gap-3">
+            <div class="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center shrink-0"><i data-lucide="clock" class="w-[18px] h-[18px] text-primary"></i></div>
+            <div><p class="text-xs text-muted-foreground font-medium uppercase">Timings</p><p class="text-sm font-bold text-foreground">10AM – 8PM</p><p class="text-xs text-muted-foreground">All Days Open</p></div>
+          </div>
+          <div class="bg-card border border-border rounded-2xl p-5 flex items-start gap-3">
+            <div class="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center shrink-0"><i data-lucide="map-pin" class="w-[18px] h-[18px] text-primary"></i></div>
+            <div><p class="text-xs text-muted-foreground font-medium uppercase">Address</p><p class="text-sm font-bold text-foreground leading-snug">E-4, Flat No 902, Sukh Dham Apt, Rajendra Nagar, 201005</p></div>
+          </div>
+          <div class="bg-card border border-border rounded-2xl p-5 flex items-start gap-3">
+            <div class="w-10 h-10 bg-primary/10 rounded-xl flex items-center justify-center shrink-0"><i data-lucide="mail" class="w-[18px] h-[18px] text-primary"></i></div>
+            <div><p class="text-xs text-muted-foreground font-medium uppercase">Email</p><a href="mailto:info@barkifypets.com" class="text-sm font-bold text-foreground hover:text-primary transition-colors">info@barkifypets.com</a></div>
+          </div>
+        </div>
+
+        <div class="rounded-2xl overflow-hidden border border-border h-64 lg:flex-1">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.6634290523!2d77.4538!3d28.6539!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM5JzE0LjAiTiA3N8KwMjcnMTMuNiJF!5e0!3m2!1sen!2sin!4v1234567890" width="100%" height="100%" style="border:0" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="BarkifyPets Location – Rajendra Nagar"></iframe>
+        </div>
+      </div>
+
+      <div class="bg-card border border-border rounded-3xl p-6 sm:p-8">
+        <div id="contact-success" class="hidden h-full flex-col items-center justify-center gap-4 py-16 text-center">
+          <div class="w-16 h-16 bg-green-50 rounded-full flex items-center justify-center"><i data-lucide="check-circle" class="w-8 h-8 text-green-600"></i></div>
+          <h3 class="text-xl font-bold text-foreground">Message Received!</h3>
+          <p class="text-muted-foreground text-sm max-w-xs leading-relaxed">Thank you for contacting BarkifyPets. We will get back to you within 2 hours.</p>
+          <button id="contact-reset" class="mt-2 text-sm font-semibold text-primary hover:underline">Send another message</button>
+        </div>
+
+        <div id="contact-form-wrap">
+          <h3 class="text-xl font-bold text-foreground mb-6">Send an Enquiry</h3>
+          <form id="contact-form" class="flex flex-col gap-4">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="text-xs font-medium text-muted-foreground mb-1.5 block uppercase tracking-wide">Full Name *</label>
+                <input required type="text" placeholder="Your name" class="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary" />
+              </div>
+              <div>
+                <label class="text-xs font-medium text-muted-foreground mb-1.5 block uppercase tracking-wide">Phone Number *</label>
+                <input required type="tel" placeholder="+91 XXXXX XXXXX" class="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary" />
+              </div>
+            </div>
+            <div>
+              <label class="text-xs font-medium text-muted-foreground mb-1.5 block uppercase tracking-wide">Email Address</label>
+              <input type="email" placeholder="your@email.com" class="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary" />
+            </div>
+            <div>
+              <label class="text-xs font-medium text-muted-foreground mb-1.5 block uppercase tracking-wide">Interested Breed</label>
+              <select class="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm focus:outline-none focus:ring-2 focus:ring-primary">
+                <option value="">Select a breed...</option>
+                <option>Golden Retriever</option><option>German Shepherd</option><option>Labrador</option><option>Poodle</option><option>French Bulldog</option><option>Beagle</option><option>Siberian Husky</option><option>Doberman</option><option>Rottweiler</option><option>Shih Tzu</option><option>Pomeranian</option><option>Dachshund</option><option>Boxer</option><option>Maltese</option>
+              </select>
+            </div>
+            <div>
+              <label class="text-xs font-medium text-muted-foreground mb-1.5 block uppercase tracking-wide">Message</label>
+              <textarea rows="4" placeholder="Tell us about your requirements, budget, timeline..." class="w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground text-sm placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary resize-none"></textarea>
+            </div>
+            <button type="submit" class="flex items-center justify-center gap-2 bg-primary text-white py-3.5 rounded-xl font-semibold hover:bg-primary/90 transition-all shadow-lg hover:shadow-primary/30 hover:-translate-y-0.5">
+              <i data-lucide="send" class="w-4 h-4"></i> Send Enquiry
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-foreground text-background pt-14 pb-6">
+  <div class="max-w-7xl mx-auto px-4">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-10">
+      <div>
+        <div class="flex items-center gap-3 mb-4">
+          <img src="/logo.png" alt="BarkifyPets" class="w-[52px] h-[52px] object-contain" />
+          <div><p class="font-bold text-base">BarkifyPets</p><p class="text-xs text-background/60">Happy Pets, Happy Hearts</p></div>
+        </div>
+        <p class="text-sm text-background/70 leading-relaxed mb-5">India's most trusted premium dog store. Health-certified puppies, 30-day guarantee, and lifetime support.</p>
+        <div class="flex gap-3">
+          <a href="https://instagram.com/barkifypets" target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="w-9 h-9 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="https://facebook.com/barkifypets" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="w-9 h-9 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://youtube.com/@barkifypets" target="_blank" rel="noopener noreferrer" aria-label="YouTube" class="w-9 h-9 bg-white/10 hover:bg-primary rounded-lg flex items-center justify-center transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M23.495 6.205a3.007 3.007 0 0 0-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 0 0 .527 6.205a31.247 31.247 0 0 0-.522 5.805 31.247 31.247 0 0 0 .522 5.783 3.007 3.007 0 0 0 2.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 0 0 2.088-2.088 31.247 31.247 0 0 0 .5-5.783 31.247 31.247 0 0 0-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>
+          </a>
+          <a href="https://wa.me/918796309194" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="w-9 h-9 bg-white/10 hover:bg-[#25D366] rounded-lg flex items-center justify-center transition-colors">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 fill-current" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-widest mb-5">Quick Links</h4>
+        <ul class="flex flex-col gap-2.5">
+          <li><a href="#home" class="text-sm text-background/70 hover:text-primary transition-colors">Home</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Our Breeds</a></li>
+          <li><a href="#categories" class="text-sm text-background/70 hover:text-primary transition-colors">Categories</a></li>
+          <li><a href="#gallery" class="text-sm text-background/70 hover:text-primary transition-colors">Gallery</a></li>
+          <li><a href="#blog" class="text-sm text-background/70 hover:text-primary transition-colors">Blog</a></li>
+          <li><a href="#contact" class="text-sm text-background/70 hover:text-primary transition-colors">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-widest mb-5">Our Breeds</h4>
+        <ul class="flex flex-col gap-2.5">
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Golden Retriever</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">German Shepherd</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Labrador</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Poodle</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">French Bulldog</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Beagle</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Husky</a></li>
+          <li><a href="#breeds" class="text-sm text-background/70 hover:text-primary transition-colors">Doberman</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold text-sm uppercase tracking-widest mb-5">Contact</h4>
+        <div class="flex flex-col gap-4">
+          <div class="flex items-start gap-3">
+            <i data-lucide="phone" class="w-4 h-4 text-primary mt-0.5 shrink-0"></i>
+            <div><a href="tel:+918796309194" class="text-sm text-background/90 hover:text-primary transition-colors font-medium">+91 87963 09194</a><p class="text-xs text-background/50">Call Us Anytime</p></div>
+          </div>
+          <div class="flex items-start gap-3">
+            <i data-lucide="map-pin" class="w-4 h-4 text-primary mt-0.5 shrink-0"></i>
+            <p class="text-sm text-background/70 leading-relaxed">E-4, Flat No 902, Sukh Dham Apartment, Rajendra Nagar – 201005</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <i data-lucide="mail" class="w-4 h-4 text-primary mt-0.5 shrink-0"></i>
+            <a href="mailto:info@barkifypets.com" class="text-sm text-background/70 hover:text-primary transition-colors">info@barkifypets.com</a>
+          </div>
+        </div>
+        <div class="mt-5 pt-5 border-t border-white/10">
+          <p class="text-xs font-semibold text-background/50 uppercase tracking-widest mb-2">Store Hours</p>
+          <p class="text-sm text-background/70">10:00 AM – 8:00 PM</p>
+          <p class="text-xs text-primary mt-0.5">Open All Days</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-xs text-background/50 text-center">&copy; <span id="footer-year"></span> BarkifyPets. All rights reserved.</p>
+      <div class="flex items-center gap-1.5 text-xs text-background/50">
+        <div class="w-1.5 h-1.5 bg-green-400 rounded-full"></div>
+        SSL Secured &nbsp;|&nbsp; Safe & Trusted
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ WHATSAPP FLOATING BUTTON ============ -->
+<div class="fixed bottom-6 right-6 z-50 flex flex-col items-end gap-3">
+  <a id="wa-call-btn" href="tel:+918796309194" aria-label="Call BarkifyPets" class="w-14 h-14 bg-rose-600 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform relative">
+    <i data-lucide="phone" class="w-6 h-6 text-white"></i>
+    <span class="absolute inset-0 rounded-full bg-rose-600 animate-ping opacity-30"></span>
+  </a>
+
+  <div id="wa-chat-window" class="hidden w-80 bg-card border border-border rounded-3xl shadow-2xl overflow-hidden">
+    <div class="bg-[#25D366] px-5 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-white/20 rounded-full flex items-center justify-center">
+          <svg viewBox="0 0 24 24" class="w-5 h-5 fill-white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </div>
+        <div><p class="text-white font-bold text-sm">BarkifyPets</p><div class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 bg-green-200 rounded-full"></span><p class="text-white/80 text-xs">Online – Reply in minutes</p></div></div>
+      </div>
+      <button id="wa-close" aria-label="Close chat" class="text-white/80 hover:text-white"><i data-lucide="x" class="w-[18px] h-[18px]"></i></button>
+    </div>
+
+    <div class="bg-[#ece5dd] px-4 py-4">
+      <div class="bg-white rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm max-w-[85%]">
+        <p class="text-xs text-[#25D366] font-bold mb-1">BarkifyPets</p>
+        <p class="text-sm text-foreground leading-relaxed">Hello! Welcome to BarkifyPets. How can we help you find your perfect furry companion today?</p>
+        <p class="text-xs text-muted-foreground mt-1.5 text-right">10:00 AM ✓✓</p>
+      </div>
+    </div>
+
+    <div class="px-4 pb-2 pt-1 bg-[#ece5dd] flex flex-col gap-1.5" id="wa-quick-messages"></div>
+
+    <div class="bg-[#ece5dd] px-3 pb-3 pt-2">
+      <form id="wa-custom-form" class="flex gap-2">
+        <input id="wa-custom-input" type="text" placeholder="Type a message..." class="flex-1 px-3 py-2.5 bg-white rounded-xl text-sm border-none focus:outline-none focus:ring-2 focus:ring-[#25D366] text-foreground placeholder:text-muted-foreground" />
+        <button type="submit" class="w-10 h-10 bg-[#25D366] rounded-xl flex items-center justify-center text-white hover:bg-[#1fb855] transition-colors shrink-0" aria-label="Send message"><i data-lucide="send" class="w-4 h-4"></i></button>
+      </form>
+    </div>
+  </div>
+
+  <button id="wa-toggle-btn" aria-label="Chat on WhatsApp" class="w-16 h-16 bg-[#25D366] rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform relative">
+    <svg id="wa-icon-open" viewBox="0 0 24 24" class="w-8 h-8 fill-white" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <i id="wa-icon-close" data-lucide="x" class="hidden w-[26px] h-[26px] text-white"></i>
+    <span class="absolute inset-0 rounded-full bg-[#25D366] animate-ping opacity-30"></span>
+  </button>
+</div>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
